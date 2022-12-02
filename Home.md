@@ -2,6 +2,6 @@
 
 ## Getting Started
 
-About us  
+[About us](https://github.com/dawnwages/wagtail-indymeet/wiki/About-us)  
 Contributing Resources  
 CoC  
