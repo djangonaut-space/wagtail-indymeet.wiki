@@ -15,3 +15,19 @@ Provide an actively accessible and inclusive space for mid - higher level Django
 
 ### OVERVIEW
 Our aim is to have a 3 month session that is repeated throughout the year. We will host weekly virtual meetings with various topics, guest speakers, and schedule time for virtual co-working. Each session will have the same schedule so new members have a good chance to join and get caught up. We plan to lean heavily on existing infrastructure like discord that is used by Django Contributors today, so the transition after each session is seamless. 
+
+
+### TIMELINE
+
+**First Month**
+
+The first month will be focused on introduction to: this program, COC,  what to know before you join, choosing a project or issue, with possible guest speakers and connecting with peer and/or SME mentors. 
+
+**Second Month**
+The second month we will gain some more traction and will likely have more coworking and debugging days, with another guest speaker, and planned midway check in day.  
+
+**Third Month**
+The third month we will continue work on the projects and tickets, have guest speakers, and a final demo day with an outro for “what’s next” and “where to continue”. Lastly, we would like to invite members to volunteer as peer mentors for the next session. 
+
+**Proposed guest speakers:**  
+Django Fellow, DSF, DFNA, PSF,  Community focused, Open source contributing focused, Project Specific speakers, Django Social
