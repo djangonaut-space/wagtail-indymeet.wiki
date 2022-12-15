@@ -14,6 +14,7 @@ Subject Matter Expert:
 Open Source Project Owner:
 - You would join one of the initial virtual meetings to show your project, and discuss your contribution process. 
 - There should be some issues tagged and well scoped out for first time contributors. 
+- You or another contributor to your project should be available 1 - 2 hours a week either attending the virtual meeting, PR reviews, or discussion on discord. 
 
 Organizer: 
 - Responsible for organizing and leading meetings, update statuses on our website and GitHub, organization communication, Code of Conduct follow through, recruiting volunteers.
