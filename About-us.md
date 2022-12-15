@@ -1,6 +1,7 @@
 ### OVERVIEW
-Djangonaut Space is a community where open source contributing newcomers, specifically focused on people from historically excluded groups, are welcome and supported to get on their feet to contribute to the Django project.  
-GOALS
+Djangonaut Space is a community where open source contributing newcomers, specifically focused on people from historically excluded groups, are welcome and supported to get on their feet to contribute to the Django project.   
+ 
+**Goals**    
 Increase contribution to and community involvement with Django 
 Facilitate getting participants started in contributing and guide them to existing resources for continued community and contributions
 Provide an actively accessible and inclusive space for mid - higher level Djangonauts.
@@ -19,15 +20,14 @@ Our aim is to have a 3 month session that is repeated throughout the year. We wi
 
 ### TIMELINE
 
-**First Month**
-
+**First Month**  
 The first month will be focused on introduction to: this program, COC,  what to know before you join, choosing a project or issue, with possible guest speakers and connecting with peer and/or SME mentors. 
 
-**Second Month**
+**Second Month**    
 The second month we will gain some more traction and will likely have more coworking and debugging days, with another guest speaker, and planned midway check in day.  
 
-**Third Month**
+**Third Month**  
 The third month we will continue work on the projects and tickets, have guest speakers, and a final demo day with an outro for “what’s next” and “where to continue”. Lastly, we would like to invite members to volunteer as peer mentors for the next session. 
 
-**Proposed guest speakers:**  
+**Proposed guest speakers:**   
 Django Fellow, DSF, DFNA, PSF,  Community focused, Open source contributing focused, Project Specific speakers, Django Social
