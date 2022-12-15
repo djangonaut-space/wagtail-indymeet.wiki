@@ -1,7 +1,7 @@
-So you know what [we are about](https://github.com/dawnwages/wagtail-indymeet/wiki/About-us), you have read our [code of conduct](https://github.com/dawnwages/wagtail-indymeet/wiki/Code-of-Conduct), and you are interested in volunteering, so what not? First of all, thank you! Our community thrives because of people like you. 
+So you know what [we are about](https://github.com/dawnwages/wagtail-indymeet/wiki/About-us), you have read our [code of conduct](https://github.com/dawnwages/wagtail-indymeet/wiki/Code-of-Conduct), and you are interested in volunteering, so what now? First of all, thank you! Our community thrives because of people like you. 
 
 ### Types of Volunteers
-There are a few ways to volunteer with this community as an Organizer, Subject Matter Expert, Peer Mentor, or Open Source Project Owner. We have tried to define each of the general responsibilities of these roles so you might better find where you'd fit in. 
+There are a few ways to volunteer with this community: as an Organizer, Subject Matter Expert, Peer Mentor, or Open Source Project Owner. We have tried to define each of the general expectations of these roles so you might better find where you'd fit in. 
 
 **Peer Mentor:**
 - Peer mentors can expect to commit 1 - 2 hours of their time each week over the 3 month session. 
