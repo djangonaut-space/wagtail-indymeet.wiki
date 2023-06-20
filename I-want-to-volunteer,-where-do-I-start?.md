@@ -1,7 +1,7 @@
 So you know what [we are about](https://github.com/djangonaut-space/wagtail-indymeet/wiki/About-us), you have read our [code of conduct](https://github.com/djangonaut-space/wagtail-indymeet/wiki/Code-of-Conduct), and you are interested in volunteering, so what now? First of all, thank you! Our community thrives because of people like you. 
 
 ### Types of Volunteers
-There are a few ways to volunteer with this community: as an Organizer, Subject Matter Expert, Peer Mentor, or Open Source Project Owner. We have tried to define each of the general expectations of these roles so you might better find where you'd fit in. 
+There are a few ways to volunteer with this community: as a [Navigator](https://github.com/djangonaut-space/pilot-program/blob/main/navigators.md), [Captain](https://github.com/djangonaut-space/pilot-program/blob/main/captains.md), or Organizer. We have summarized those roles here as an overview but please read their detailed guidelines to get a more in-depth understanding of each. 
 
 **Navigator:**
 - Navigators can expect to commit 2-4 hours of their time each week over the 3 month session. 
@@ -19,6 +19,6 @@ There are a few ways to volunteer with this community: as an Organizer, Subject 
 - Responsible for organizing and leading meetings, update statuses on our website and GitHub, organization communication, Code of Conduct follow through, recruiting volunteers.
 
 
-If you are still not sure here is a very basic guide that might help. If you still have questions please reach out to us and we can help you find your fit by emailing contact@djangonaut.space! 
+If you still have questions please reach out to us and we can help you find your fit by emailing contact@djangonaut.space! 
 
 
